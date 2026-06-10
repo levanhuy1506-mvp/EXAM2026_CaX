@@ -1,0 +1,40 @@
+body{
+    background:#f4f6f9;
+}
+
+.header-box{
+    background:linear-gradient(90deg,#2457e6,#4285f4);
+    color:white;
+    padding:25px;
+    border-radius:12px;
+}
+
+.header-box h2{
+    font-weight:bold;
+}
+
+.card{
+    border:none;
+    border-radius:12px;
+}
+
+.table td,
+.table th{
+    vertical-align:middle;
+}
+
+.badge-stock{
+    background:#d4edda;
+    color:#198754;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.badge-out{
+    background:#f8d7da;
+    color:#dc3545;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
